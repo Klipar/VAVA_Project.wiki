@@ -281,7 +281,6 @@ erDiagram
 
     project {
         int id PK
-        int created_by
         String title
         String description
         TIMESTAMP deadline
