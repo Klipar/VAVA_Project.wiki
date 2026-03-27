@@ -231,8 +231,7 @@ KanbanService | Формування даних для дошки, фільтр�
             │       │   ├── ProjectRepository.java
             │       │   └── NotificationRepository.java
             │       ├── middleware/
-            │       │   ├── AuthMiddleware.java
-            │       │   └── DBMiddleware.java
+            │       │   └── AuthMiddleware.java
             │       ├── controller/
             │       ├── database/
             │       │   └── MigrationRunner.java
@@ -252,8 +251,7 @@ KanbanService | Формування даних для дошки, фільтр�
 
 **Розгортання:** окремий процес на тому ж сервері, що й БД. Layer 2 надсилає JSON та отримує JSON.
 
-==Дописати роботу з AI. Що іде на вступ та виступ==
-
+[[AI Task Assignment Service — Python Microservice]]
 ---
 
 ## Layer 3 — Data / Persistence Layer (DB)
